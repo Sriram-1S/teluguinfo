@@ -104,5 +104,6 @@
   font-size: 12px;
   margin: 12px 0 0;
 }
-
+.info-box, .warning-box { color: #1f2937; }
+.info-box a, .warning-box a { color: #0b5cad; }
 
