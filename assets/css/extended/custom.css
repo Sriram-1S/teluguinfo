@@ -106,4 +106,49 @@
 }
 .info-box, .warning-box { color: #1f2937; }
 .info-box a, .warning-box a { color: #0b5cad; }
+/* ===== Article white card look - add at the END of master CSS ===== */
+.post-single {
+  /* light colours inside the article, even when the site is in dark mode */
+  --entry: #f5f7fa;
+  --primary: #111111;
+  --secondary: #666666;
+  --tertiary: #d6d6d6;
+  --content: #222222;
+  --code-bg: #f1f1f1;
+  --border: #dddddd;
+
+  background: #ffffff;
+  color: var(--content);
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  padding: 16px 20px 24px;
+}
+
+/* divider under breadcrumb, title and author line */
+.post-single .post-header {
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+}
+
+.post-single .post-title {
+  color: #111111;
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.post-single .breadcrumbs,
+.post-single .breadcrumbs a,
+.post-single .post-meta {
+  color: #666666;
+}
+
+.post-single .post-content a:not(.whatsapp-btn):not(.telegram-btn) {
+  color: #0b5cad;
+}
+
+@media (max-width: 600px) {
+  .post-single { padding: 12px 12px 20px; }
+  .post-single .post-title { font-size: 23px; }
+}
 
