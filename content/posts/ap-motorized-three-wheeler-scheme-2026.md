@@ -1,5 +1,5 @@
 +++
-title = "AP దివ్యాంగులకు ఉచిత 3 వీలర్ 2026: అర్హతలు, అప్లై విధానం, చివరి తేదీ డిసెంబర్ 31"
+title = "AP దివ్యాంగులకు ఉచిత 3 వీలర్ వాహనం 2026: అర్హతలు, అప్లై విధానం, చివరి తేదీ"
 date = "2026-12-26"
 lastmod = "2026-12-26"
 slug = "ap-motorized-three-wheeler-scheme-2026"
@@ -45,11 +45,16 @@ alt = "AP దివ్యాంగుల మూడు చక్రాల మో�
 </div>
 
 <div class="follow-box">
-
-**కొత్త పథకాల సమాచారం మీ ఫోన్‌లోనే పొందండి**
-
-[WhatsApp ఛానల్‌లో చేరండి](https://www.whatsapp.com/channel/0029VbCOvZq1dAw0grhjJ10p) | [Telegram ఛానల్‌లో చేరండి](https://t.me/telugucurrentaffairsandquizzes)
-
+  <p class="label">🔔 అప్‌డేట్స్ మిస్ అవ్వకండి — ఫాలో అవ్వండి</p>
+  <div class="btn-row">
+    <a href="https://www.whatsapp.com/channel/0029VbCOvZq1dAw0grhjJ10p" target="_blank" rel="noopener" class="whatsapp-btn">
+      WhatsApp Channel
+    </a>
+    <a href="https://t.me/telugucurrentaffairsandquizzes" target="_blank" rel="noopener" class="telegram-btn">
+      Telegram Channel
+    </a>
+  </div>
+  <p class="sub-text">తాజా Government Schemes & Farmer Updates కోసం ఫాలో అవ్వండి</p>
 </div>
 
 ## మీకు అర్హత ఉందా? ఒక్క నిమిషంలో చూసుకోండి
@@ -165,6 +170,6 @@ alt = "AP దివ్యాంగుల మూడు చక్రాల మో�
 
 ---
 
-**డిస్‌క్లైమర్:** teluguinfo.in ప్రభుత్వ వెబ్‌సైట్ కాదు. అందుబాటులో ఉన్న ప్రకటనలు, వార్తల ఆధారంగా అవగాహన కోసం ఈ సమాచారం ఇచ్చాం. తుది అర్హత, ఎంపిక సంబంధిత అధికారుల నిర్ణయం ప్రకారమే ఉంటాయి.
+**డిస్‌క్లైమర్:** teluguinfo.in ప్రభుత్వ వెబ్‌సైట్ కాదు. అందుబాటులో ఉన్న ప్రభుత్వ ప్రకటనలు ఆధారంగా అవగాహన కోసం ఈ సమాచారం ఇచ్చాం. తుది అర్హత, ఎంపిక సంబంధిత అధికారుల నిర్ణయం ప్రకారమే ఉంటాయి.
 
 *చివరిగా అప్‌డేట్ చేసింది: 26 డిసెంబర్ 2026*
