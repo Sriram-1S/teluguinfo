@@ -10,7 +10,7 @@ categories = ["ప్రభుత్వ సేవలు"]
 draft = false
 
 [cover]
-image = "/images/ap-sir-final-voter-list-2026-check-name.webp"
+image = "/images/ap-sir-final-voter-list-2026-check-name.jpg"
 alt = "AP SIR తుది ఓటర్ల జాబితా 2026లో పేరు చెక్ చేసే విధానం"
 +++
 
