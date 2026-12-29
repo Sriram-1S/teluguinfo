@@ -5,7 +5,7 @@ draft = false
 slug = "ap-3-lakh-houses-pmay-g-2-update"
 description = "PMAY-G 2.0 కింద ఆంధ్రప్రదేశ్‌కు 3 లక్షల ఇళ్ల తొలి విడత (₹3,600 కోట్ల విలువ) అందజేశారు. బుర్రిపాలెంలో 177 ఇళ్ల 3D ప్రింటింగ్ పైలట్ వివరాలు, లబ్ధిదారులు తెలుసుకోవాల్సిన విషయాలు."
 author = "మధు"
-categories = ["Government Schemes"]
+categories = ["Govt Schemes"]
 
 [cover]
   image = "images/ap-pmay-g-3-lakh-houses-update.jpg"
