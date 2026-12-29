@@ -34,7 +34,14 @@ categories = ["Govt Schemes"]
 
 </div>
 
-📲 తాజా అప్‌డేట్స్ కోసం: [WhatsApp Channel](https://www.whatsapp.com/channel/0029VbCOvZq1dAw0grhjJ10p) | [Telegram Channel](https://t.me/telugucurrentaffairsandquizzes)
+<div class="follow-box">
+  <p class="label">🔔 అప్‌డేట్స్ మిస్ అవ్వకండి — ఫాలో అవ్వండి</p>
+  <div class="btn-row">
+    <a class="whatsapp-btn" href="https://www.whatsapp.com/channel/0029VbCOvZq1dAw0grhjJ10p" target="_blank" rel="noopener">WhatsApp Channel</a>
+    <a class="telegram-btn" href="https://t.me/telugucurrentaffairsandquizzes" target="_blank" rel="noopener">Telegram Channel</a>
+  </div>
+  <p class="sub-text">తాజా Government Schemes & Farmer Updates కోసం ఫాలో అవ్వండి</p>
+</div>
 
 ## PM కిసాన్‌కు ఎవరు అర్హులు?
 
