@@ -6,7 +6,7 @@ date = 2026-12-29T18:00:00+05:30
 author = "మధు"
 draft = false
 
-categories = ["Government Schemes"]
+categories = ["Govt Schemes"]
 
 [cover]
   image = "/images/pm-kisan-new-registration-2027-ap.webp"
