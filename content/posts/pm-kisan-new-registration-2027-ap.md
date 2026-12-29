@@ -9,7 +9,7 @@ draft = false
 categories = ["Govt Schemes"]
 
 [cover]
-  image = "/images/pm-kisan-new-registration-2027-ap.webp"
+  image = "/images/pm-kisan-new-registration-2027-ap.jpg"
   alt = "PM Kisan కొత్త రిజిస్ట్రేషన్ 2027 AP రైతుల గైడ్"
 +++
 
