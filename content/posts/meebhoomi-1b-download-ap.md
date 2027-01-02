@@ -9,7 +9,7 @@ categories = ["Agriculture"]
    
 
 [cover]
-image = "images/meebhoomi-1b-download.jpg"
+image = "images/meebhoomi-1b-download-2027.jpg"
 alt = "మీభూమి పోర్టల్‌లో 1B download చేసే విధానం"
 +++
 
