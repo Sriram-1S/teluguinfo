@@ -1,7 +1,7 @@
 +++
 title = "వెల్ఫేర్ అసిస్టెంట్ ప్రమోషన్ 2027: G.O.Ms.No.1 లో ఏముంది?"
-date = 2027-01-02T10:00:00+05:30
-lastmod = 2027-01-02T10:00:00+05:30
+date = 2027-01-02T00:05:00+05:30
+lastmod = 2027-01-02T00:05:00+05:30
 
 author = "మధు"
 description = "AP Welfare & Education Assistant Promotion GO 2027: ఏ శాఖలో ఏ పోస్టు, Pay Scale, షరతులు, Urban Secretaries పరిస్థితి సులభంగా తెలుసుకోండి."
